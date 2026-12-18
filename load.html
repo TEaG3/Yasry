@@ -71,7 +71,7 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
 
 
       /* Always show the activation artwork; it is independent of activation result.
-         Use a viewport-sized background so legacy PS4 WebKit does not need dvh/object-fit. */
+         Use a viewport-sized background with legacy-browser-compatible sizing. */
       html,body{height:100%;min-height:100%;background-color:#050706}
       body{background-image:url("./img.jpg");background-repeat:no-repeat;background-position:center center;background-size:contain}
 
