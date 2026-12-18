@@ -60,7 +60,7 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
   </head>
   <body>
     <div id="brand">مكتب الياسري <span style="color:#789087;font-weight:500;letter-spacing:.12em"> / تفعيل PS4</span></div>
-    <img id="loader-art" src="./img.jpg" alt="مكتب الياسري" loading="eager" decoding="async" />
+
 
     <div id="spin"></div>
     <div id="msg">Restart your console</div>
@@ -213,5 +213,7 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
       }
     </script>
     <script type="module" src="./js/jb.js" onerror="loaderError()"></script>
+    <!-- Keep image fetching after the activation module request; it is never awaited. -->
+    <img id="loader-art" src="./img.jpg" alt="مكتب الياسري" loading="eager" fetchpriority="low" decoding="async" />
   </body>
 </html>
