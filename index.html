@@ -50,6 +50,7 @@ hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#514565,tran
 .btn.ghost{background:linear-gradient(120deg,#171624,#10101b);color:#f7eaf5;border-color:#62566f;box-shadow:none}
 #note{margin-top:14px;font-size:11px;color:#aaa5bb;min-height:20px;text-align:center}
 .home-entry{margin-top:25px;text-align:center}.home-entry .btn{width:min(100%,360px);min-height:54px;font-size:15px;letter-spacing:.4px}.back-home{width:100%;margin-bottom:18px}
+#restart-notice{display:none;margin:14px 0 8px;padding:13px 15px;text-align:center;border:2px solid var(--gold);border-radius:10px;background:rgba(245,185,66,.12);color:#ffe0a0;font-size:clamp(14px,2.2vw,17px);font-weight:900;line-height:1.8;box-shadow:0 0 22px rgba(245,185,66,.12)}
 .reload-image{display:none;width:min(100%,440px);max-height:230px;object-fit:contain;margin:18px auto;border-radius:12px;box-shadow:0 14px 35px #0008}
 footer{text-align:center;color:#938da6;font-size:11px;margin:19px 0 4px}
 @media(max-width:520px){body{padding:12px}.panel{padding:22px 15px;border-radius:14px}.services{gap:8px}.service{padding:12px 10px;min-height:80px}.service b{font-size:12px}.service span{font-size:11px}.row{font-size:11px}.btn{width:100%}.intro{padding:16px}}
@@ -162,6 +163,7 @@ footer{font-size:10px;margin:6px 0 0;line-height:1.4}
 <div class="row"><span class="lbl">التوافق</span><span class="val" id="v-sup">—</span></div>
 <div class="row"><span class="lbl">حالة الخدمة</span><span class="val" id="v-st">جارٍ فحص إصدار النظام...</span></div>
 <div class="row"><span class="lbl">ملفات الكاش</span><span class="val" id="v-cache">—</span></div>
+<div id="restart-notice" role="status">أعد تشغيل المتصفح بعد تحديث ملفات الكاش، ثم افتح الموقع مجدداً.</div>
 <img id="reload-image" class="reload-image" src="./img.jpg" alt="مكتب الياسري">
 <div id="picker"><div class="ptitle" id="picker-title">جاهز</div><div class="btns" id="btn-container"></div></div>
 <div id="note" aria-live="polite"></div>
@@ -188,7 +190,7 @@ footer{font-size:10px;margin:6px 0 0;line-height:1.4}
 
     var homeScreen = $("home-screen");
     var toolsScreen = $("tools-screen");
-    $("run-anyway").onclick = function () { homeScreen.style.display = "none"; toolsScreen.style.display = "block"; window.scrollTo(0, 0); };
+    $("run-anyway").onclick = function () { homeScreen.style.display = "none"; toolsScreen.style.display = "block"; var notice = $("restart-notice"); var image = $("reload-image"); if (notice) notice.style.display = "block"; if (image) image.style.display = "block"; window.scrollTo(0, 0); };
     $("back-home").onclick = function () { toolsScreen.style.display = "none"; homeScreen.style.display = "block"; window.scrollTo(0, 0); };
 
     var params = new URLSearchParams(location.search);
@@ -282,13 +284,15 @@ footer{font-size:10px;margin:6px 0 0;line-height:1.4}
 
         picker.style.display = "block";
         ptitle.textContent = "تم تحديث الملفات — أعد تشغيل المتصفح";
+        var restartNotice = $("restart-notice");
+        if (restartNotice) { restartNotice.textContent = "تم تحديث ملفات الكاش. أعد تشغيل المتصفح الآن ثم افتح الموقع مجدداً."; restartNotice.style.display = "block"; }
         var reloadImage = $("reload-image");
         if (reloadImage) reloadImage.style.display = "block";
         container.innerHTML = "";
 
         var btn = document.createElement("button");
         btn.className = "btn";
-        btn.textContent = "إعادة تحميل الصفحة";
+        btn.textContent = "إعادة تحميل الصفحة بعد إعادة تشغيل المتصفح";
         btn.onclick = function () { location.reload(); };
         container.appendChild(btn);
         btn.focus();
