@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>MANSOOR0X | PS4 Loader</title>
+    <title>معرض الياسري | تفعيل PS4</title>
     <style>
       :root { color-scheme: dark; --bg:#050807; --panel:#0b1411; --line:#18382c; --green:#38f5a0; --muted:#789087; --red:#ff6678; }
       *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -12,11 +12,11 @@
       #brand{position:relative;z-index:1;display:flex;align-items:center;gap:12px;padding:20px 26px;border-bottom:1px solid rgba(56,245,160,.16);font-size:12px;letter-spacing:.22em;font-weight:800;color:#eafff4;text-transform:uppercase}
       #brand:before{content:"M0";display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--green);border-radius:11px;color:var(--green);font-size:13px;letter-spacing:-.06em;box-shadow:0 0 22px rgba(56,245,160,.16)}
       #brand:after{content:"PS4 • GOLDHEN";margin-left:auto;color:var(--muted);font-size:9px;letter-spacing:.16em}
-      #spin{position:fixed;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border:3px solid #193328;border-top-color:var(--green);border-right-color:var(--green);border-radius:50%;animation:spin .72s linear infinite;filter:drop-shadow(0 0 10px rgba(56,245,160,.25))}
+      #loader-art{position:fixed;top:9%;left:50%;transform:translateX(-50%);width:min(86vw,560px);max-height:32vh;object-fit:contain;border-radius:14px;filter:drop-shadow(0 12px 28px rgba(0,0,0,.55));z-index:1}\n      #spin{position:fixed;top:59%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border:3px solid #193328;border-top-color:var(--green);border-right-color:var(--green);border-radius:50%;animation:spin .72s linear infinite;filter:drop-shadow(0 0 10px rgba(56,245,160,.25))}
       #spin:after{content:"";position:absolute;inset:9px;border:1px solid rgba(56,245,160,.22);border-radius:50%}
       @keyframes spin{to{transform:rotate(360deg)}}
-      #msg{position:fixed;top:calc(50% + 76px);left:8%;right:8%;text-align:center;font-size:12px;letter-spacing:.08em;color:var(--red);display:none}
-      #success{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);display:none;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:24px;width:min(90%,440px);border:1px solid rgba(56,245,160,.2);border-radius:22px;background:rgba(8,20,14,.86);box-shadow:0 20px 80px rgba(0,0,0,.45)}
+      #msg{position:fixed;top:calc(59% + 76px);left:8%;right:8%;text-align:center;font-size:12px;letter-spacing:.08em;color:var(--red);display:none}
+      #success{position:fixed;top:69%;left:50%;transform:translate(-50%,-50%);display:none;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:24px;width:min(90%,440px);border:1px solid rgba(56,245,160,.2);border-radius:22px;background:rgba(8,20,14,.86);box-shadow:0 20px 80px rgba(0,0,0,.45)}
       #success-check{width:74px;height:74px;border-radius:22px;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 0 34px rgba(56,245,160,.25);animation:popIn .4s cubic-bezier(.175,.885,.32,1.275) both}
       #success-check svg{width:38px;height:38px;stroke:#04110a;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
       #success-check svg polyline{stroke-dasharray:50;stroke-dashoffset:50;animation:drawCheck .35s ease .3s forwards}
@@ -39,7 +39,7 @@
     </style>
   </head>
   <body>
-    <div id="brand">MANSOOR0X <span style="color:#789087;font-weight:500;letter-spacing:.12em"> / PS4 LOADER</span></div>
+    <div id="brand">معرض الياسري <span style="color:#789087;font-weight:500;letter-spacing:.12em"> / PS4 LOADER</span></div>\n    <img id="loader-art" src="./img.jpg" alt="معرض الياسري">
 
     <div id="spin"></div>
     <div id="msg">Restart your console</div>
