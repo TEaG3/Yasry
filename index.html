@@ -1,58 +1,120 @@
-<!DOCTYPE html>
-<html lang="en" manifest="cache.appcache">
+<!doctype html>
+<html lang="ar" dir="rtl" manifest="cache.appcache">
 <head>
 <meta charset="utf-8">
-<title></title>
-
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07172c">
+<title>معرض الياسري | خدمات PS4 وPS5</title>
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{color-scheme:dark;--bg:#050505;--panel:#0b0b0b;--line:#242424;--muted:#777;--white:#f5f5f5;--green:#b8ff5c;--amber:#ffd166;--red:#ff6262}
-html,body{min-height:100%;background:var(--bg);color:var(--white);font:14px/1.65 "Courier New",Courier,monospace}
-body{display:flex;align-items:center;justify-content:center;padding:32px 18px;
-background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:32px 32px}
-#w{width:100%;max-width:560px;padding:30px;background:linear-gradient(145deg,#101010,#070707);border:1px solid #292929;position:relative;box-shadow:0 24px 90px #000,0 0 0 1px #ffffff08}
-#w:before{content:"";position:absolute;left:-1px;top:-1px;width:72px;height:2px;background:var(--green)}
-.brand{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#eee;margin-bottom:28px;display:flex;align-items:center;gap:12px}
-.brand:before{content:"";display:inline-block;width:8px;height:8px;background:var(--green);box-shadow:0 0 14px #b8ff5c88}
-.brand{font-weight:bold}
-.row{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:42px;padding:8px 12px;border:1px solid #1c1c1c;background:#090909;margin:7px 0}
-.lbl{color:#777;white-space:nowrap;min-width:86px;text-transform:uppercase;font-size:11px;letter-spacing:.12em}
-.val{text-align:right;word-break:break-word;color:#eee}
-hr{border:0;border-top:1px solid var(--line);margin:22px 0}
-.ok{color:var(--green)!important}.warn{color:var(--amber)!important}.err{color:var(--red)!important}.dim{color:#777!important}
-#picker{margin-top:25px;display:none}
-.ptitle{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#888;margin-bottom:15px;text-align:center}
-.btns{display:flex;gap:12px}
-.btn{flex:1;min-height:48px;padding:14px 12px;background:var(--white);color:#050505;border:1px solid var(--white);font:bold 12px/1.2 "Courier New",Courier,monospace;cursor:pointer;text-transform:uppercase;letter-spacing:.14em;text-align:center;transition:background .18s,border-color .18s,color .18s,transform .18s}
-.btn:hover:not(:disabled){background:var(--green);border-color:var(--green);transform:translateY(-2px)}
-.btn.ghost{background:transparent;color:var(--white);border-color:#3a3a3a}
-.btn.ghost:hover:not(:disabled){background:#171717;border-color:#aaa;color:#fff}
-.btn:focus:not(:disabled),.btn.ghost:focus:not(:disabled){outline:2px solid var(--green);outline-offset:3px}
-.btn:disabled{background:#181818;color:#555;border-color:#222;cursor:not-allowed}
-#note{margin-top:18px;font-size:10px;color:#666;min-height:18px;text-align:center;letter-spacing:.08em}
-@media(max-width:480px){#w{padding:22px 17px}.brand{font-size:11px;letter-spacing:.18em}.row{padding:8px;font-size:12px}.btns{gap:8px}.btn{font-size:11px;padding:13px 7px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+:root{color-scheme:dark;--navy:#061326;--panel:#0b1d35;--line:#234366;--cyan:#42d8ff;--blue:#287cff;--lime:#d6ff32;--white:#f4f8ff;--muted:#9bb0c8;--gold:#d4af37}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:radial-gradient(ellipse at 78% 18%,#123a63 0%,transparent 34%),radial-gradient(ellipse at 12% 82%,#092d50 0%,transparent 42%),linear-gradient(135deg,#050d1c,#081a31 58%,#050d1a);color:var(--white);font-family:Tahoma,Arial,sans-serif}
+body{padding:0 18px 36px;overflow-x:hidden}
+.page{max-width:1160px;margin:auto}
+header{height:86px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #315578;padding:0 4px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand-mark{width:48px;height:48px;border:1px solid var(--cyan);border-radius:14px;display:grid;place-items:center;color:var(--cyan);font-size:25px;box-shadow:0 0 22px #42d8ff25}
+.brand-name{font-size:20px;font-weight:900;line-height:1.35}
+.brand-sub{font-size:10px;color:var(--cyan);letter-spacing:1.2px;direction:ltr;text-align:right}
+.header-tag{font-size:11px;color:#b6cce1;border:1px solid #315578;border-radius:20px;padding:8px 13px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:52px 12px 34px}
+.copy h1{font-size:clamp(28px,4vw,48px);line-height:1.4;font-weight:900;text-shadow:0 3px 18px #0008}
+.copy h1 span{display:block;color:var(--lime)}
+.lead{color:#d0deec;font-size:16px;line-height:1.9;margin-top:15px;max-width:610px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.chip{border:1px solid #426181;background:#0c213b;color:#d8e8f7;border-radius:9px;padding:7px 12px;font-size:12px}
+.chip b{color:var(--cyan);margin-left:5px}
+.stage{min-height:255px;position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.stage:before{content:"";position:absolute;inset:18% 4% 5%;background:linear-gradient(90deg,#173a5d,#0a203b);border:1px solid #2d6b91;transform:perspective(500px) rotateX(58deg);box-shadow:0 24px 40px #0009,0 0 30px #42d8ff20;z-index:-1}
+.console{position:relative;width:94px;height:180px;margin:0 13px;border-radius:18px 9px 12px 18px;background:linear-gradient(90deg,#dce7f3,#fff 40%,#a9bfd4 92%);box-shadow:13px 18px 30px #0009;transform:skewY(-4deg)}
+.console:before{content:"";position:absolute;left:-9px;top:8px;width:17px;height:164px;border-radius:16px;background:linear-gradient(90deg,#0c1522,#425a75,#101a2a)}
+.console:after{content:"";position:absolute;right:13px;top:15px;width:2px;height:145px;background:#637b94;opacity:.55}
+.console.dark{width:78px;height:148px;background:linear-gradient(90deg,#111b2b,#28384d,#090f1a);border:1px solid #40536a}
+.console.dark:before{display:none}
+.controller{position:absolute;bottom:13px;width:104px;height:39px;border-radius:20px 20px 16px 16px;background:linear-gradient(#dce6f0,#879cb2);box-shadow:0 10px 22px #0009}
+.controller:before,.controller:after{content:"";position:absolute;top:12px;width:8px;height:8px;border-radius:50%;background:#16263b}
+.controller:before{left:24px}.controller:after{right:24px}
+.controller.c2{right:3%;background:linear-gradient(#27384d,#0a1422);transform:scale(.82)}
+.controller.c1{left:3%;transform:scale(.82)}
+.section-title{text-align:center;font-size:21px;margin:4px 0 16px}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.service{background:linear-gradient(145deg,#102a49,#091a30);border:1px solid #284a6b;border-radius:13px;padding:16px 14px;min-height:98px;box-shadow:0 12px 24px #0003}
+.service strong{display:block;color:#fff;font-size:14px;margin-bottom:6px}
+.service span{font-size:11px;color:var(--muted);line-height:1.6}
+.service .ico{color:var(--cyan);font-size:20px;margin-bottom:6px}
+.activation{margin:26px auto 0;max-width:720px;padding:22px;background:linear-gradient(145deg,#0e2948,#09182b);border:1px solid #38618a;border-radius:17px;box-shadow:0 20px 50px #0005}
+.activation-head{text-align:center}
+.activation-head h2{font-size:21px;margin-bottom:6px}
+.activation-head p{color:var(--muted);font-size:12px}
+.device-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:17px 0}
+.device{border:1px solid #294968;border-radius:10px;padding:11px;text-align:center;background:#08182a}
+.device b{display:block;font-size:14px}
+.device small{color:var(--muted);font-size:10px}
+.rows{margin-top:14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border:1px solid #24415f;background:#07172a;border-radius:8px;margin:7px 0;font-size:12px}
+.lbl{color:#9bb0c8}.val{color:#f2f7ff;text-align:left;overflow-wrap:anywhere}
+.ok{color:#a9ff9c!important}.warn{color:#ffd166!important}.err{color:#ff8585!important}.dim{color:#8da2b8!important}
+hr{border:0;border-top:1px solid #294968;margin:16px 0}
+#picker{display:none;margin-top:16px}
+.ptitle{text-align:center;color:#c4d7e9;font-size:13px;margin:10px 0 14px}
+.btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{min-height:48px;min-width:190px;padding:13px 20px;border-radius:10px;border:1px solid var(--cyan);background:linear-gradient(100deg,#1768d9,#1b9bd0);color:white;font:700 14px Tahoma,Arial,sans-serif;cursor:pointer;box-shadow:0 7px 22px #087bce35}
+.btn:hover:not(:disabled){filter:brightness(1.13);transform:translateY(-1px)}
+.btn.ghost{background:#0a1a2e;border-color:#54708d;color:#e4eef8;box-shadow:none}
+.btn:focus{outline:2px solid var(--lime);outline-offset:3px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+#note{min-height:22px;text-align:center;color:#9db5cd;font-size:11px;margin-top:13px;line-height:1.7}
+.offline-note{margin:14px auto 0;text-align:center;color:#b7cce0;font-size:11px;line-height:1.8}
+footer{text-align:center;color:#7189a3;font-size:10px;margin:24px 0 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:34px 4px 24px;gap:6px}.copy{text-align:center}.lead{margin-left:auto;margin-right:auto}.chips{justify-content:center}.stage{min-height:215px}.console{transform:scale(.85) skewY(-4deg);margin:0 7px}.console.dark{transform:scale(.82)}.services{grid-template-columns:1fr 1fr}.header-tag{display:none}}
+@media(max-width:420px){body{padding-left:12px;padding-right:12px}.brand-name{font-size:16px}.brand-mark{width:41px;height:41px}.services{gap:8px}.service{padding:12px 10px}.device-grid{gap:7px}.btn{width:100%}.activation{padding:16px 12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
-
 </head>
 <body>
-<div id="w">
-  <div class="brand">
-   
+<div class="page">
+<header>
+  <div class="brand"><div class="brand-mark">◈</div><div><div class="brand-name">معرض الياسري</div><div class="brand-sub">AL-YASRI EXHIBITION</div></div></div>
+  <div class="header-tag">خدمات PS4 و PS5 • تعديل وترقية وصيانة</div>
+</header>
+<main>
+<section class="hero">
+  <div class="copy">
+    <h1>معرض الياسري لكسر حماية <span>وتعديل PS4 &amp; PS5</span></h1>
+    <p class="lead">وجهتك لخدمات أجهزة PlayStation، التعديل، ترقية التخزين، الصيانة وتجهيز الألعاب. يتم فحص إصدار النظام تلقائياً قبل إظهار خيارات التفعيل المتاحة.</p>
+    <div class="chips"><div class="chip"><b>◇</b> كسر حماية مدعوم</div><div class="chip"><b>○</b> تحديثات وألعاب</div><div class="chip"><b>×</b> ترقية SSD</div><div class="chip"><b>□</b> صيانة الأجهزة</div></div>
   </div>
-  <div class="row"><span class="lbl">Firmware</span><span class="val" id="v-fw">detecting...</span></div>
-  <div class="row"><span class="lbl">Support</span><span class="val" id="v-sup">&mdash;</span></div>
-  <div class="row"><span class="lbl">Status</span><span class="val" id="v-st">detecting firmware...</span></div>
-  <div class="row"><span class="lbl">Cache</span><span class="val" id="v-cache">&mdash;</span></div>
-  <hr>
-
+  <div class="stage" aria-label="رسم توضيحي لأجهزة بلايستيشن"><div class="console"></div><div class="console dark"></div><div class="controller c1"></div><div class="controller c2"></div></div>
+</section>
+<h2 class="section-title">خدمات معرض الياسري</h2>
+<section class="services">
+  <div class="service"><div class="ico">◈</div><strong>تعديل الأجهزة</strong><span>معلومات التوافق وخيارات التعديل المتاحة حسب الجهاز.</span></div>
+  <div class="service"><div class="ico">⇧</div><strong>ترقية التخزين SSD</strong><span>ترقية سعة التخزين وتحسين تجربة الاستخدام.</span></div>
+  <div class="service"><div class="ico">▣</div><strong>صيانة فورية</strong><span>خدمات فحص وصيانة أجهزة PlayStation.</span></div>
+  <div class="service"><div class="ico">◉</div><strong>الألعاب والتحديثات</strong><span>عرض خدمات الألعاب والتحديثات المتوفرة.</span></div>
+</section>
+<section class="activation" aria-label="فحص الجهاز والتفعيل">
+  <div class="activation-head"><h2>فحص الجهاز وتفعيل التعديل</h2><p>الكشف التلقائي عن إصدار النظام وحالة الكاش قبل المتابعة</p></div>
+  <div class="device-grid">
+    <div class="device"><b>PS4</b><small>محمل التفعيل المتاح في هذه النسخة</small></div>
+    <div class="device"><b>PS5</b><small>خدمات المعرض — لا يوجد محمل PS5 في هذه النسخة</small></div>
+  </div>
+  <div class="rows">
+    <div class="row"><span class="lbl">الجهاز / إصدار النظام</span><span class="val" id="v-fw">جارٍ الكشف...</span></div>
+    <div class="row"><span class="lbl">التوافق</span><span class="val" id="v-sup">—</span></div>
+    <div class="row"><span class="lbl">حالة التفعيل</span><span class="val" id="v-st">جارٍ فحص إصدار النظام...</span></div>
+    <div class="row"><span class="lbl">ملفات الكاش</span><span class="val" id="v-cache">—</span></div>
+  </div>
   <div id="picker">
-    <div class="ptitle" id="picker-title">Ready</div>
+    <div class="ptitle" id="picker-title">جاهز</div>
     <div class="btns" id="btn-container"></div>
   </div>
-  <div id="note"></div>
+  <div id="note" aria-live="polite"></div>
+  <p class="offline-note">يدعم تجهيز ملفات الكاش مسبقاً ثم فتح الصفحة واستخدام الملفات المخزنة عند انقطاع الإنترنت، متى كانت جميع الملفات قد اكتملت في ذاكرة المتصفح.</p>
+</section>
+</main>
+<footer>معرض الياسري • خدمات PlayStation</footer>
 </div>
-
 <script>
 (function () {
     function $(id) { return document.getElementById(id); }
@@ -104,7 +166,7 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
     set("v-sup", supported ? "Supported" : "Not supported", supported ? "ok" : "err");
 
     function go(payload) {
-        setState("Loading jailbreak...", "warn");
+        setState("جارٍ تشغيل التفعيل...", "warn");
         var options = new URLSearchParams(location.search || location.hash.slice(1));
         if (payload) options.set("payload", payload);
         var query = options.toString();
@@ -115,68 +177,55 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
         var picker = $("picker");
         var container = $("btn-container");
         var ptitle = $("picker-title");
+        var note = $("note");
 
         picker.style.display = "block";
         container.innerHTML = "";
 
         if (!isSupported) {
-            setState("Unsupported firmware", "err");
-            ptitle.textContent = "Unsupported (" + (key || "unknown") + ")";
-
-            var btn = document.createElement("button");
-            btn.className = "btn ghost";
-            btn.textContent = "Run Anyway";
-            btn.onclick = function () { go(); };
-            container.appendChild(btn);
-            btn.focus();
-        } else {
-            setState("Ready", "ok");
-            ptitle.textContent = "Choose Payload (Press X)";
-
-            /* ── GoldHEN (default, always focused first) ── */
-            var btnGH = document.createElement("button");
-            btnGH.className = "btn";
-            btnGH.textContent = "GoldHEN";
-            btnGH.setAttribute("tabindex", "1");
-            btnGH.onclick = function () { go("goldhen"); };
-
-            /* ── HEN (only reachable by navigating right / sliding pad) ── */
-            var btnHen = document.createElement("button");
-            btnHen.className = "btn ghost";
-            btnHen.textContent = "HEN";
-            btnHen.setAttribute("tabindex", "2");
-            btnHen.onclick = function () { go("hen"); };
-
-            container.appendChild(btnGH);
-            container.appendChild(btnHen);
-
-            /*
-             * Focus GoldHEN immediately. Pressing X on the PS4 controller
-             * fires the focused button immediately.
-             */
-            btnGH.focus();
-
-            var note = $("note");
-            if (note) { note.textContent = ""; }
-
-            /*
-             * Keyboard trap: arrow-key / D-pad navigation between
-             * the two buttons so the PS4 controller works correctly.
-             */
-            function handleNav(e) {
-                var focused = document.activeElement;
-                if (e.key === "ArrowRight" || e.key === "ArrowDown") {
-                    e.preventDefault();
-                    if (focused === btnGH && !btnHen.disabled) { btnHen.focus(); }
-                } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
-                    e.preventDefault();
-                    if (focused === btnHen && !btnGH.disabled) { btnGH.focus(); }
-                }
-            }
-
-            btnGH.addEventListener("keydown", handleNav);
-            btnHen.addEventListener("keydown", handleNav);
+            setState("إصدار النظام غير مدعوم", "bad");
+            ptitle.textContent = "هذا الإصدار غير مدعوم";
+            if (note) note.textContent = "تحقق من إصدار النظام قبل المتابعة.";
+            return;
         }
+
+        setState("الجهاز جاهز", "ok");
+        ptitle.textContent = "اختر طريقة التفعيل";
+
+        var autoBtn = document.createElement("button");
+        autoBtn.className = "btn";
+        autoBtn.textContent = "تفعيل التعديل";
+        autoBtn.setAttribute("tabindex", "1");
+        autoBtn.onclick = function () {
+            if (note) note.textContent = "جارٍ بدء التفعيل التلقائي باستخدام GoldHEN...";
+            go("goldhen");
+        };
+
+        var manualBtn = document.createElement("button");
+        manualBtn.className = "btn ghost";
+        manualBtn.textContent = "التفعيل اليدوي";
+        manualBtn.setAttribute("tabindex", "2");
+        manualBtn.onclick = function () {
+            container.innerHTML = "";
+            ptitle.textContent = "اختر الحمولة يدوياً";
+            var gh = document.createElement("button");
+            gh.className = "btn";
+            gh.textContent = "GoldHEN";
+            gh.onclick = function () { go("goldhen"); };
+            var hen = document.createElement("button");
+            hen.className = "btn ghost";
+            hen.textContent = "HEN";
+            hen.onclick = function () { go("hen"); };
+            container.appendChild(gh);
+            container.appendChild(hen);
+            gh.focus();
+            if (note) note.textContent = "اختر الحمولة المناسبة لجهازك.";
+        };
+
+        container.appendChild(autoBtn);
+        container.appendChild(manualBtn);
+        autoBtn.focus();
+        if (note) note.textContent = "التلقائي: GoldHEN. اليدوي: اختيار GoldHEN أو HEN.";
     }
 
     function promptReload() {
@@ -200,26 +249,26 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
     var ac = window.applicationCache;
 
     function cacheReady() {
-        setCache("cached -- offline ready", true);
+        setCache("الكاش جاهز — يعمل دون إنترنت", true);
         showPicker(supported);
     }
     function cacheError() {
         if (ac.status === ac.IDLE) return cacheReady();
-        setCache("cache unavailable -- reconnect and reload", false);
+        setCache("الكاش غير مكتمل — اتصل بالإنترنت وحدّث الصفحة", false);
         showPicker(supported);
     }
     function cacheUpdated() {
         try { ac.swapCache(); } catch (e) {}
-        setCache("update downloaded", true);
+        setCache("تم تنزيل تحديث الكاش — أعد تحميل الصفحة", true);
         promptReload();
     }
     function cacheDownloading() {
-        setCache("caching for offline...", false);
+        setCache("جارٍ تجهيز ملفات العمل دون إنترنت...", false);
         $("picker").style.display = "none";
     }
 
     if (!ac) {
-        setCache("offline caching not supported", false);
+        setCache("المتصفح لا يدعم التخزين المؤقت لهذا الموقع", false);
         showPicker(supported);
     } else {
         ac.addEventListener("downloading", cacheDownloading, false);
@@ -236,7 +285,7 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
         else if (ac.status === ac.IDLE)         cacheReady();
         else if (ac.status === ac.DOWNLOADING)  cacheDownloading();
         else if (!navigator.onLine || ac.status === ac.OBSOLETE) cacheError();
-        else setCache("checking cache...", false);
+        else setCache("جارٍ التحقق من الكاش...", false);
     }
 })();
 </script>
