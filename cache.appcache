@@ -1,9 +1,10 @@
 CACHE MANIFEST
-# PS4 offline cache (rev 17 - remove activation artwork)
+# PS4 offline cache (rev 18 - success screen artwork)
 
 ./
 index.html
 load.html
+img.jpg
 load.html?payload=hen
 load.html?payload=hen&log=1
 load.html?payload=goldhen
