@@ -49,6 +49,7 @@ hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#514565,tran
 .btn:hover:not(:disabled){filter:brightness(1.15);transform:translateY(-2px)}
 .btn.ghost{background:linear-gradient(120deg,#171624,#10101b);color:#f7eaf5;border-color:#62566f;box-shadow:none}
 #note{margin-top:14px;font-size:11px;color:#aaa5bb;min-height:20px;text-align:center}
+.home-entry{margin-top:25px;text-align:center}.home-entry .btn{width:min(100%,360px);min-height:54px;font-size:15px;letter-spacing:.4px}.back-home{width:100%;margin-bottom:18px}
 .reload-image{display:none;width:min(100%,440px);max-height:230px;object-fit:contain;margin:18px auto;border-radius:12px;box-shadow:0 14px 35px #0008}
 footer{text-align:center;color:#938da6;font-size:11px;margin:19px 0 4px}
 @media(max-width:520px){body{padding:12px}.panel{padding:22px 15px;border-radius:14px}.services{gap:8px}.service{padding:12px 10px;min-height:80px}.service b{font-size:12px}.service span{font-size:11px}.row{font-size:11px}.btn{width:100%}.intro{padding:16px}}
@@ -86,6 +87,7 @@ footer{color:#718078}
 </head>
 <body>
 <div class="wrap"><main class="panel">
+<div id="home-screen">
 <header>
 <div class="brand">مكتب الياسري</div>
 <div class="sub">بيع وشراء • تجهيز ألعاب • صيانة</div>
@@ -102,8 +104,12 @@ footer{color:#718078}
 <div class="service"><b>تنزيل وتجهيز الألعاب</b><span>تنزيل الألعاب وتجهيز الأجهزة حسب المتاح.</span></div>
 <div class="service"><b>الصيانة والفحص</b><span>فحص الأجهزة وتشخيص الأعطال وخدمات الصيانة.</span></div>
 </section>
+<div class="home-entry"><button type="button" class="btn" id="run-anyway">الدخول / RUN ANYWAY</button></div>
+</div>
+<div id="tools-screen" style="display:none">
 <hr>
 <section id="tools" aria-label="خدمة PS4">
+<button type="button" class="btn ghost back-home" id="back-home">رجوع إلى الرئيسية</button>
 <div class="tools-head"><h2>خدمة PS4</h2><p>فحص إصدار النظام وتجهيز ملفات التفعيل المدعومة</p></div>
 <div class="row"><span class="lbl">الجهاز / إصدار النظام</span><span class="val" id="v-fw">جارٍ الكشف...</span></div>
 <div class="row"><span class="lbl">التوافق</span><span class="val" id="v-sup">—</span></div>
@@ -113,6 +119,7 @@ footer{color:#718078}
 <div id="picker"><div class="ptitle" id="picker-title">جاهز</div><div class="btns" id="btn-container"></div></div>
 <div id="note" aria-live="polite"></div>
 </section>
+</div>
 </main><footer>مكتب الياسري • بيع وشراء • ألعاب • شاشات • صيانة</footer></div>
 <script>
 (function () {
@@ -131,6 +138,11 @@ footer{color:#718078}
     function setCache(t, ok) {
         set("v-cache", t, ok ? "ok" : "dim");
     }
+
+    var homeScreen = $("home-screen");
+    var toolsScreen = $("tools-screen");
+    $("run-anyway").onclick = function () { homeScreen.style.display = "none"; toolsScreen.style.display = "block"; window.scrollTo(0, 0); };
+    $("back-home").onclick = function () { toolsScreen.style.display = "none"; homeScreen.style.display = "block"; window.scrollTo(0, 0); };
 
     var params = new URLSearchParams(location.search);
     /* Every row js/ps4_offsets.js carries, and which kernel stage drives it:
