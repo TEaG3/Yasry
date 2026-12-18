@@ -1,8 +1,9 @@
 CACHE MANIFEST
-# 14.02 + 14.04 (rev 6 - separate HEN and automatic GoldHEN buttons)
+# PS4 offline cache (rev 7 - Yasry image + HEN/GoldHEN UI)
 
 ./
 index.html
+img.jpg
 load.html
 load.html?payload=hen
 load.html?payload=hen&log=1
