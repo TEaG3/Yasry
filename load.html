@@ -12,7 +12,6 @@
       #brand{position:relative;z-index:2;display:flex;align-items:center;gap:12px;padding:20px 26px;border-bottom:1px solid rgba(56,245,160,.16);font-size:12px;letter-spacing:.22em;font-weight:800;color:#eafff4;text-transform:uppercase}
       #brand:before{content:"AY";display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--green);border-radius:11px;color:var(--green);font-size:13px;letter-spacing:-.06em;box-shadow:0 0 22px rgba(56,245,160,.16)}
       #brand:after{content:"PS4 • GOLDHEN";margin-left:auto;color:var(--muted);font-size:9px;letter-spacing:.16em}
-      #loader-art{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;object-fit:contain;object-position:center;z-index:0;pointer-events:none;user-select:none;filter:drop-shadow(0 0 18px rgba(0,0,0,.98)) drop-shadow(0 0 42px rgba(0,0,0,.82))}
       #msg{left:50%;right:auto;top:calc(59% + 76px);transform:translateX(-50%);width:min(88%,440px);padding:13px 18px;border:1px solid rgba(255,107,107,.48);border-radius:12px;background:rgba(5,8,6,.88);box-shadow:0 12px 36px rgba(0,0,0,.62),0 0 22px rgba(255,107,107,.12);text-shadow:0 2px 5px #000;font-weight:800;line-height:1.8}
       #spin{position:fixed;z-index:2;top:59%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border:3px solid #193328;border-top-color:var(--green);border-right-color:var(--green);border-radius:50%;animation:spin .72s linear infinite;filter:drop-shadow(0 0 10px rgba(56,245,160,.25))}
       #spin:after{content:"";position:absolute;inset:9px;border:1px solid rgba(56,245,160,.22);border-radius:50%}
@@ -32,7 +31,6 @@
       body.done #success{display:flex}
       body.fail #msg{display:block}
       body.log #spin,body.log #msg,body.log #success{display:none}
-      body.log #loader-art{display:none}
       body.log #wrap{position:relative;z-index:1;padding:22px;max-width:1100px;margin:0 auto}
       body.log #state{display:block;font-size:14px;font-weight:800;margin-bottom:12px;letter-spacing:.08em;color:var(--green)}
       body.log #out{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;background:rgba(3,9,6,.9);border:1px solid var(--line);border-radius:14px;padding:16px;height:calc(100vh - 105px);overflow:auto;color:#c9e8d8}
@@ -75,7 +73,6 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
   <body>
 
 
-    <img id="loader-art" src="./img.jpg" alt="مكتب الياسري" loading="eager" fetchpriority="low" decoding="async" />
     <div id="spin"></div>
     <section id="activation-feedback" aria-live="polite" aria-label="Activation status">
       <div id="msg">Restart your console</div>
