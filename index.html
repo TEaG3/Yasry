@@ -158,6 +158,19 @@ footer{font-size:10px;margin:6px 0 0;line-height:1.4}
 #reload-image{display:none}
 @media(max-width:560px){#tools-screen .hud-top{align-items:flex-start}#tools-screen .ps-mark{font-size:15px}#tools-screen .device-card{padding:12px}#tools-screen .btns{grid-template-columns:1fr}#tools-screen .btn.warning{grid-column:auto}#tools-screen .row{gap:7px;padding:8px}.lbl,.val{font-size:11px}}
 
+
+/* Final palette cleanup for the Al-Yasiri project only */
+:root{--white:#f4f7f5;--green:#76ff03;--amber:#f5b942;--cyan:#76ff03;--violet:#76ff03;--pink:#f5b942}
+body{color:var(--text-main);background:linear-gradient(135deg,#050706 0%,#0a120e 52%,#070a09 100%)}
+.panel:before{background:linear-gradient(90deg,transparent,#76ff03,#f5b942)}
+.home-entry .btn{background:linear-gradient(110deg,#76ff03,#a5ff58);color:#071006;border-color:#76ff03}
+#tools-screen .activation-shell{min-height:clamp(470px,70vh,680px);display:flex;flex-direction:column;justify-content:center}
+#tools-screen .device-card{position:relative}
+#tools-screen .device-card:after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:repeating-linear-gradient(0deg,transparent 0 5px,rgba(118,255,3,.018) 6px 7px);opacity:.5}
+#tools-screen .btn:focus-visible,#tools-screen button:focus-visible,#home-screen button:focus-visible{outline:2px solid #f5b942;outline-offset:4px}
+#tools-screen .btn:disabled{opacity:.55;cursor:wait;transform:none}
+@media(max-height:650px) and (min-width:600px){#tools-screen .activation-shell{min-height:0;padding:16px}#tools-screen .device-card{margin:8px 0;padding:10px}#tools-screen .row{min-height:34px;margin:5px 0;padding:6px 10px}#tools-screen .hud-footer{margin-top:9px;padding-top:8px}}
+
 </style>
 </head>
 <body>
