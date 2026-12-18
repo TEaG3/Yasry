@@ -190,42 +190,30 @@ footer{text-align:center;color:#7189a3;font-size:10px;margin:24px 0 0}
         }
 
         setState("الجهاز جاهز", "ok");
-        ptitle.textContent = "اختر طريقة التفعيل";
+        ptitle.textContent = "اختر نوع التفعيل";
 
-        var autoBtn = document.createElement("button");
-        autoBtn.className = "btn";
-        autoBtn.textContent = "تفعيل التعديل";
-        autoBtn.setAttribute("tabindex", "1");
-        autoBtn.onclick = function () {
-            if (note) note.textContent = "جارٍ بدء التفعيل التلقائي باستخدام GoldHEN...";
+        var henBtn = document.createElement("button");
+        henBtn.className = "btn ghost";
+        henBtn.textContent = "تفعيل HEN";
+        henBtn.setAttribute("aria-label", "تفعيل HEN");
+        henBtn.onclick = function () {
+            if (note) note.textContent = "جارٍ بدء تفعيل HEN...";
+            go("hen");
+        };
+
+        var goldhenBtn = document.createElement("button");
+        goldhenBtn.className = "btn";
+        goldhenBtn.textContent = "تفعيل GoldHEN تلقائياً";
+        goldhenBtn.setAttribute("aria-label", "تفعيل GoldHEN تلقائياً");
+        goldhenBtn.onclick = function () {
+            if (note) note.textContent = "جارٍ بدء GoldHEN تلقائياً...";
             go("goldhen");
         };
 
-        var manualBtn = document.createElement("button");
-        manualBtn.className = "btn ghost";
-        manualBtn.textContent = "التفعيل اليدوي";
-        manualBtn.setAttribute("tabindex", "2");
-        manualBtn.onclick = function () {
-            container.innerHTML = "";
-            ptitle.textContent = "اختر الحمولة يدوياً";
-            var gh = document.createElement("button");
-            gh.className = "btn";
-            gh.textContent = "GoldHEN";
-            gh.onclick = function () { go("goldhen"); };
-            var hen = document.createElement("button");
-            hen.className = "btn ghost";
-            hen.textContent = "HEN";
-            hen.onclick = function () { go("hen"); };
-            container.appendChild(gh);
-            container.appendChild(hen);
-            gh.focus();
-            if (note) note.textContent = "اختر الحمولة المناسبة لجهازك.";
-        };
-
-        container.appendChild(autoBtn);
-        container.appendChild(manualBtn);
-        autoBtn.focus();
-        if (note) note.textContent = "التلقائي: GoldHEN. اليدوي: اختيار GoldHEN أو HEN.";
+        container.appendChild(henBtn);
+        container.appendChild(goldhenBtn);
+        henBtn.focus();
+        if (note) note.textContent = "اختر HEN للتفعيل العادي أو GoldHEN للتفعيل التلقائي.";
     }
 
     function promptReload() {
