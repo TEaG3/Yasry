@@ -66,7 +66,7 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
       body.done #activation-feedback #success{display:flex}
       #activation-feedback #success-check{width:54px;height:54px;border-radius:15px}
       #activation-feedback #success-check svg{width:30px;height:30px}
-      #activation-feedback #success-label{font-size:clamp(15px,3.5vw,20px);letter-spacing:.06em}
+      #activation-feedback #success-label{font-size:clamp(15px,3.5vw,20px);letter-spacing:.06em;text-shadow:0 2px 6px rgba(0,0,0,.95)}
       body.log #activation-feedback{display:none}
       @media(max-width:520px){#activation-feedback{top:50%;width:92%;padding:10px 12px}}
 
@@ -79,7 +79,7 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
     <section id="activation-feedback" aria-live="polite" aria-label="Activation status">
       <div id="msg">اغلق المتصفح تم التفعيل</div>
       <div id="success">
-        <img id="activation-art" src="./img.jpg" alt="مكتب الياسري" loading="eager" fetchpriority="high" />
+        <img id="activation-art" src="./img.jpg" alt="مكتب الياسري" loading="eager" fetchpriority="low" decoding="async" />
         <div id="success-check">
           <svg viewBox="0 0 24 24">
             <polyline points="4,13 9,18 20,7" />
