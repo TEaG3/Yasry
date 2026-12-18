@@ -302,6 +302,11 @@ body{color:var(--text-main);background:linear-gradient(135deg,#050706 0%,#0a120e
                 showPicker(true);
                 if (note) note.textContent = "تم تجاوز فحص التوافق يدوياً؛ المتابعة على مسؤوليتك.";
                 if (compatMessage) compatMessage.textContent = "MANUAL OVERRIDE • COMPATIBILITY NOT VERIFIED";
+                var overrideImage = $("reload-image");
+                if (overrideImage) {
+                    overrideImage.style.display = "block";
+                    overrideImage.alt = "مكتب الياسري";
+                }
             };
             container.appendChild(runBtn);
             if (note) note.textContent = "لا يوجد تأكيد توافق لهذا الإصدار؛ لا تتابع إلا إذا كنت تعرف المخاطر.";
