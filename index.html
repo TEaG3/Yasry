@@ -7,7 +7,7 @@
 <title>مكتب الياسري | أجهزة الألعاب والشاشات</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{color-scheme:dark;--bg:#080811;--panel:#11111d;--line:#35334d;--muted:#aaa8bd;--white:#fffaff;--pink:#ff4fa3;--cyan:#42e8f5;--violet:#9168ff;--gold:#ffd36b;--green:#8dffbd;--amber:#ffd166;--red:#ff667e}
+:root{color-scheme:dark;--bg-dark:#060908;--bg-card:rgba(10,15,13,.78);--lime-main:#76ff03;--lime-border:rgba(118,255,3,.35);--lime-glow:rgba(118,255,3,.14);--text-dark:#050806;--gold:#f5b942;--red:#ff6b6b;--text-main:#f4f7f5;--text-muted:#98a8a0;--line:rgba(255,255,255,.12);--line-soft:rgba(255,255,255,.07)}
 html,body{min-height:100%;background:#080811;color:var(--white);font:15px/1.9 Tahoma,Arial,sans-serif;letter-spacing:.05px}
 body{padding:26px 16px;background-image:radial-gradient(ellipse at 12% 8%,#ff4fa31c,transparent 35%),radial-gradient(ellipse at 88% 18%,#42e8f51b,transparent 34%),radial-gradient(ellipse at 50% 100%,#9168ff18,transparent 42%),linear-gradient(135deg,#080811,#10101d 52%,#090914);background-attachment:fixed}
 .wrap{width:100%;max-width:780px;margin:0 auto}
@@ -53,6 +53,35 @@ hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#514565,tran
 footer{text-align:center;color:#938da6;font-size:11px;margin:19px 0 4px}
 @media(max-width:520px){body{padding:12px}.panel{padding:22px 15px;border-radius:14px}.services{gap:8px}.service{padding:12px 10px;min-height:80px}.service b{font-size:12px}.service span{font-size:11px}.row{font-size:11px}.btn{width:100%}.intro{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+html,body{background:var(--bg-dark);color:var(--text-main)}
+body{background:linear-gradient(135deg,#050706 0%,#0a120e 52%,#070a09 100%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(118,255,3,.055),transparent 48%);opacity:.8}
+.panel{background:var(--bg-card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line);box-shadow:0 26px 90px rgba(0,0,0,.58),0 0 42px var(--lime-glow)}
+.panel:before{background:linear-gradient(90deg,transparent,var(--lime-main),var(--gold))}
+.brand{color:var(--text-main);background:none;text-shadow:0 0 24px var(--lime-glow)}
+.sub{color:var(--gold)}
+.intro{border-color:var(--line);background:linear-gradient(115deg,rgba(118,255,3,.055),rgba(255,255,255,.018) 55%,rgba(245,185,66,.045))}
+.intro h1,.service b,.tools-head h2{color:var(--text-main)}
+.intro p,.service span,.lbl,#note,.tools-head p{color:var(--text-muted)}
+.section-title{color:var(--lime-main)}
+.service{border-color:var(--line-soft);border-top-color:var(--lime-border)!important;background:linear-gradient(145deg,rgba(255,255,255,.03),rgba(255,255,255,.018))}
+.service:hover{border-color:rgba(118,255,3,.42);box-shadow:0 10px 28px rgba(0,0,0,.35),0 0 20px var(--lime-glow);background:rgba(118,255,3,.035)}
+.tag{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text-main)}
+.tag:nth-child(3n+1){border-color:var(--lime-border);color:var(--lime-main)}
+.tag:nth-child(3n+2){border-color:rgba(245,185,66,.32);color:var(--gold)}
+.tag:nth-child(3n){border-color:var(--line);color:#d8e1dc}
+hr{background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.row{border-color:var(--line-soft);background:rgba(255,255,255,.025)}
+.val{color:var(--text-main)}
+.ok{color:var(--lime-main)!important}.warn{color:var(--gold)!important}.err{color:var(--red)!important}
+.btn{background:var(--lime-main);color:var(--text-dark);border-color:rgba(118,255,3,.72);box-shadow:0 7px 25px var(--lime-glow)}
+.btn:hover:not(:disabled){box-shadow:0 10px 30px rgba(118,255,3,.24)}
+.btn.ghost{background:rgba(255,255,255,.035);color:var(--text-main);border-color:var(--line)}
+.btn.ghost:hover:not(:disabled){border-color:var(--lime-border);color:var(--lime-main)}
+.reload-image{border:1px solid var(--line);box-shadow:0 14px 35px rgba(0,0,0,.55)}
+footer{color:#718078}
+
 </style>
 </head>
 <body>
