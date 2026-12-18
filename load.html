@@ -18,6 +18,7 @@
       @keyframes spin{to{transform:rotate(360deg)}}
       #msg{position:fixed;z-index:2;top:calc(59% + 76px);left:8%;right:8%;text-align:center;font-size:12px;letter-spacing:.08em;color:var(--red);display:none}
       #success{position:fixed;z-index:2;top:69%;left:50%;transform:translate(-50%,-50%);display:none;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:24px;width:min(90%,440px);border:1px solid rgba(56,245,160,.2);border-radius:22px;background:rgba(8,20,14,.86);box-shadow:0 20px 80px rgba(0,0,0,.45)}
+      #activation-art{display:block;width:min(100%,360px);max-height:27vh;object-fit:contain;border-radius:12px;margin:0 auto 2px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.7))}
       #success-check{width:74px;height:74px;border-radius:22px;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 0 34px rgba(56,245,160,.25);animation:popIn .4s cubic-bezier(.175,.885,.32,1.275) both}
       #success-check svg{width:38px;height:38px;stroke:#04110a;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
       #success-check svg polyline{stroke-dasharray:50;stroke-dashoffset:50;animation:drawCheck .35s ease .3s forwards}
@@ -61,6 +62,7 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
       #activation-feedback #msg{position:static;transform:none;inset:auto;width:100%;padding:8px 10px;border:0;border-radius:9px;background:rgba(255,107,107,.09);box-shadow:none;color:#ff8585;text-shadow:0 2px 5px #000;font-size:clamp(12px,2.6vw,15px);font-weight:900;line-height:1.8;letter-spacing:.02em;display:none}
       body.fail #activation-feedback #msg{display:block}
       #activation-feedback #success{position:static;inset:auto;transform:none;width:100%;padding:7px 8px;border:0;border-radius:9px;background:transparent;box-shadow:none;gap:10px;display:none}
+      #activation-feedback #activation-art{max-height:25vh;width:min(100%,340px)}
       body.done #activation-feedback #success{display:flex}
       #activation-feedback #success-check{width:54px;height:54px;border-radius:15px}
       #activation-feedback #success-check svg{width:30px;height:30px}
@@ -77,12 +79,13 @@ body.log #out{border-color:var(--line);color:#c9e8d8}
     <section id="activation-feedback" aria-live="polite" aria-label="Activation status">
       <div id="msg">اغلق المتصفح تم التفعيل</div>
       <div id="success">
+        <img id="activation-art" src="./img.jpg" alt="مكتب الياسري" loading="eager" fetchpriority="high" />
         <div id="success-check">
           <svg viewBox="0 0 24 24">
             <polyline points="4,13 9,18 20,7" />
           </svg>
         </div>
-        <div id="success-label">GoldHEN Loaded</div>
+        <div id="success-label">اغلق المتصفح تم التفعيل</div>
       </div>
     </section>
 
