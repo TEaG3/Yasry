@@ -3,115 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#07172c">
-<title>مكتب الياسري | بيع وشراء وصيانة أجهزة الألعاب</title>
+<meta name="theme-color" content="#050505">
+<title>مكتب الياسري | أجهزة الألعاب والشاشات</title>
 <style>
-:root{color-scheme:dark;--navy:#061326;--panel:#0b1d35;--line:#234366;--cyan:#42d8ff;--blue:#287cff;--lime:#d6ff32;--white:#f4f8ff;--muted:#9bb0c8;--gold:#d4af37}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%;background:radial-gradient(ellipse at 78% 18%,#123a63 0%,transparent 34%),radial-gradient(ellipse at 12% 82%,#092d50 0%,transparent 42%),linear-gradient(135deg,#050d1c,#081a31 58%,#050d1a);color:var(--white);font-family:Tahoma,Arial,sans-serif}
-body{padding:0 18px 36px;overflow-x:hidden}
-.page{max-width:1160px;margin:auto}
-header{height:86px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #315578;padding:0 4px}
-.brand{display:flex;align-items:center;gap:13px}
-.brand-mark{width:48px;height:48px;border:1px solid var(--cyan);border-radius:14px;display:grid;place-items:center;color:var(--cyan);font-size:25px;box-shadow:0 0 22px #42d8ff25}
-.brand-name{font-size:20px;font-weight:900;line-height:1.35}
-.brand-sub{font-size:10px;color:var(--cyan);letter-spacing:1.2px;direction:ltr;text-align:right}
-.header-tag{font-size:11px;color:#b6cce1;border:1px solid #315578;border-radius:20px;padding:8px 13px}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:52px 12px 34px}
-.copy h1{font-size:clamp(28px,4vw,48px);line-height:1.4;font-weight:900;text-shadow:0 3px 18px #0008}
-.copy h1 span{display:block;color:var(--lime)}
-.lead{color:#d0deec;font-size:16px;line-height:1.9;margin-top:15px;max-width:610px}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
-.chip{border:1px solid #426181;background:#0c213b;color:#d8e8f7;border-radius:9px;padding:7px 12px;font-size:12px}
-.chip b{color:var(--cyan);margin-left:5px}
-.stage{min-height:210px;position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate}.reload-image{display:none;width:min(100%,440px);max-height:240px;object-fit:contain;margin:0 auto 16px;border-radius:14px;filter:drop-shadow(0 16px 28px #0009)}
-.stage:before{content:"";position:absolute;inset:18% 4% 5%;background:linear-gradient(90deg,#173a5d,#0a203b);border:1px solid #2d6b91;transform:perspective(500px) rotateX(58deg);box-shadow:0 24px 40px #0009,0 0 30px #42d8ff20;z-index:-1}
-.console{position:relative;width:94px;height:180px;margin:0 13px;border-radius:18px 9px 12px 18px;background:linear-gradient(90deg,#dce7f3,#fff 40%,#a9bfd4 92%);box-shadow:13px 18px 30px #0009;transform:skewY(-4deg)}
-.console:before{content:"";position:absolute;left:-9px;top:8px;width:17px;height:164px;border-radius:16px;background:linear-gradient(90deg,#0c1522,#425a75,#101a2a)}
-.console:after{content:"";position:absolute;right:13px;top:15px;width:2px;height:145px;background:#637b94;opacity:.55}
-.console.dark{width:78px;height:148px;background:linear-gradient(90deg,#111b2b,#28384d,#090f1a);border:1px solid #40536a}
-.console.dark:before{display:none}
-.controller{position:absolute;bottom:13px;width:104px;height:39px;border-radius:20px 20px 16px 16px;background:linear-gradient(#dce6f0,#879cb2);box-shadow:0 10px 22px #0009}
-.controller:before,.controller:after{content:"";position:absolute;top:12px;width:8px;height:8px;border-radius:50%;background:#16263b}
-.controller:before{left:24px}.controller:after{right:24px}
-.controller.c2{right:3%;background:linear-gradient(#27384d,#0a1422);transform:scale(.82)}
-.controller.c1{left:3%;transform:scale(.82)}
-.section-title{text-align:center;font-size:21px;margin:4px 0 16px}
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.service{background:linear-gradient(145deg,#102a49,#091a30);border:1px solid #284a6b;border-radius:13px;padding:16px 14px;min-height:98px;box-shadow:0 12px 24px #0003}
-.service strong{display:block;color:#fff;font-size:14px;margin-bottom:6px}
-.service span{font-size:11px;color:var(--muted);line-height:1.6}
-.service .ico{color:var(--cyan);font-size:20px;margin-bottom:6px}
-.activation{margin:26px auto 0;max-width:720px;padding:22px;background:linear-gradient(145deg,#0e2948,#09182b);border:1px solid #38618a;border-radius:17px;box-shadow:0 20px 50px #0005}
-.activation-head{text-align:center}
-.activation-head h2{font-size:21px;margin-bottom:6px}
-.activation-head p{color:var(--muted);font-size:12px}
-.device-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:17px 0}
-.device{border:1px solid #294968;border-radius:10px;padding:11px;text-align:center;background:#08182a}
-.device b{display:block;font-size:14px}
-.device small{color:var(--muted);font-size:10px}
-.rows{margin-top:14px}
-.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border:1px solid #24415f;background:#07172a;border-radius:8px;margin:7px 0;font-size:12px}
-.lbl{color:#9bb0c8}.val{color:#f2f7ff;text-align:left;overflow-wrap:anywhere}
-.ok{color:#a9ff9c!important}.warn{color:#ffd166!important}.err{color:#ff8585!important}.dim{color:#8da2b8!important}
-hr{border:0;border-top:1px solid #294968;margin:16px 0}
-#picker{display:none;margin-top:16px}
-.ptitle{text-align:center;color:#c4d7e9;font-size:13px;margin:10px 0 14px}
-.btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.btn{min-height:48px;min-width:190px;padding:13px 20px;border-radius:10px;border:1px solid var(--cyan);background:linear-gradient(100deg,#1768d9,#1b9bd0);color:white;font:700 14px Tahoma,Arial,sans-serif;cursor:pointer;box-shadow:0 7px 22px #087bce35}
-.btn:hover:not(:disabled){filter:brightness(1.13);transform:translateY(-1px)}
-.btn.ghost{background:#0a1a2e;border-color:#54708d;color:#e4eef8;box-shadow:none}
-.btn:focus{outline:2px solid var(--lime);outline-offset:3px}
-.btn:disabled{opacity:.45;cursor:not-allowed}
-#note{min-height:22px;text-align:center;color:#9db5cd;font-size:11px;margin-top:13px;line-height:1.7}
-.offline-note{margin:14px auto 0;text-align:center;color:#b7cce0;font-size:11px;line-height:1.8}
-footer{text-align:center;color:#7189a3;font-size:10px;margin:24px 0 0}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:34px 4px 24px;gap:6px}.copy{text-align:center}.lead{margin-left:auto;margin-right:auto}.chips{justify-content:center}.stage{min-height:215px}.console{transform:scale(.85) skewY(-4deg);margin:0 7px}.console.dark{transform:scale(.82)}.services{grid-template-columns:1fr 1fr}.header-tag{display:none}}
-@media(max-width:420px){body{padding-left:12px;padding-right:12px}.brand-name{font-size:16px}.brand-mark{width:41px;height:41px}.services{gap:8px}.service{padding:12px 10px}.device-grid{gap:7px}.btn{width:100%}.activation{padding:16px 12px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:dark;--bg:#050505;--panel:#0b0b0b;--line:#292929;--muted:#858585;--white:#f5f5f5;--green:#b8ff5c;--amber:#ffd166;--red:#ff6262}
+html,body{min-height:100%;background:var(--bg);color:var(--white);font:14px/1.75 Tahoma,Arial,sans-serif}
+body{padding:26px 16px;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:32px 32px}
+.wrap{width:100%;max-width:760px;margin:0 auto}
+.panel{background:linear-gradient(145deg,#101010,#070707);border:1px solid #292929;position:relative;box-shadow:0 24px 90px #000;padding:30px}
+.panel:before{content:"";position:absolute;right:-1px;top:-1px;width:90px;height:2px;background:var(--green)}
+.brand{font-size:clamp(22px,5vw,32px);font-weight:900;color:#fff;margin-bottom:6px}
+.sub{color:var(--green);font:11px/1.8 "Courier New",monospace;letter-spacing:.12em;margin-bottom:24px}
+.intro{border:1px solid #242424;background:#090909;padding:18px;margin-bottom:20px}
+.intro h1{font-size:18px;margin-bottom:7px}
+.intro p{color:#aaa;font-size:13px;line-height:2}
+.section-title{font-size:12px;color:#888;letter-spacing:.14em;margin:22px 0 12px}
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.service{min-height:82px;padding:13px;border:1px solid #242424;background:#090909}
+.service b{display:block;color:#f3f3f3;font-size:14px;margin-bottom:4px}
+.service span{display:block;color:#888;font-size:11px;line-height:1.7}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.tag{border:1px solid #303030;background:#0a0a0a;padding:6px 10px;color:#cfcfcf;font:11px "Courier New",monospace;direction:ltr}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+#tools{padding-top:2px}
+.tools-head{text-align:center;margin-bottom:15px}
+.tools-head h2{font-size:15px}
+.tools-head p{color:#777;font-size:11px;margin-top:4px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px;padding:8px 11px;border:1px solid #1c1c1c;background:#090909;margin:7px 0}
+.lbl{color:#777;font-size:11px;white-space:nowrap}
+.val{text-align:left;overflow-wrap:anywhere;color:#eee;font-size:12px}
+.ok{color:var(--green)!important}.warn{color:var(--amber)!important}.err{color:var(--red)!important}.dim{color:#777!important}
+#picker{margin-top:20px;display:none}
+.ptitle{font-size:11px;color:#aaa;margin-bottom:13px;text-align:center}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{flex:1;min-width:145px;min-height:46px;padding:12px;background:var(--white);color:#050505;border:1px solid var(--white);font:bold 12px Tahoma,Arial,sans-serif;cursor:pointer}
+.btn:hover:not(:disabled){background:var(--green);border-color:var(--green)}
+.btn.ghost{background:transparent;color:var(--white);border-color:#3a3a3a}
+#note{margin-top:14px;font-size:11px;color:#888;min-height:20px;text-align:center}
+.reload-image{display:none;width:min(100%,440px);max-height:230px;object-fit:contain;margin:18px auto;border-radius:10px}
+footer{text-align:center;color:#666;font-size:10px;margin:18px 0 4px}
+@media(max-width:520px){body{padding:12px}.panel{padding:21px 15px}.services{gap:7px}.service{padding:11px 9px}.service b{font-size:12px}.service span{font-size:10px}.row{font-size:11px}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<div class="page">
+<div class="wrap"><main class="panel">
 <header>
-  <div class="brand"><div class="brand-mark">◈</div><div><div class="brand-name">مكتب الياسري</div><div class="brand-sub">بيع • شراء • ألعاب • صيانة</div></div></div>
-  <div class="header-tag">PlayStation • Xbox • الشاشات</div>
+<div class="brand">مكتب الياسري</div>
+<div class="sub">بيع وشراء • تجهيز ألعاب • صيانة</div>
 </header>
-<main>
-<section class="hero">
-  <div class="copy">
-    <h1>مكتب الياسري <span>لبيع وشراء أجهزة الألعاب</span></h1>
-    <p class="lead">بيع وشراء أجهزة PlayStation 4 وPlayStation 5 وPlayStation 2 وPlayStation 3 وXbox، بالإضافة إلى الشاشات. نوفر تنزيل وتجهيز الألعاب وخدمات الصيانة.</p>
-    <div class="chips"><div class="chip"><b>◇</b> بيع وشراء الأجهزة</div><div class="chip"><b>○</b> تنزيل الألعاب</div><div class="chip"><b>×</b> أجهزة Xbox</div><div class="chip"><b>□</b> صيانة وشاشات</div></div>
-  </div>
-  <div class="stage" aria-hidden="true"><div class="console"></div><div class="console dark"></div><div class="controller c1"></div><div class="controller c2"></div></div>
+<section class="intro">
+<h1>كل ما يخص أجهزة الألعاب والشاشات</h1>
+<p>مكتب الياسري لبيع وشراء أجهزة الألعاب، وتجهيز وتنزيل الألعاب، وبيع وشراء الشاشات، وخدمات فحص وصيانة الأجهزة.</p>
+<div class="tags"><span class="tag">PLAYSTATION 5</span><span class="tag">PLAYSTATION 4</span><span class="tag">PLAYSTATION 3</span><span class="tag">PLAYSTATION 2</span><span class="tag">XBOX</span><span class="tag">SCREENS</span></div>
 </section>
-<h2 class="section-title">خدمات مكتب الياسري</h2>
+<div class="section-title">خدمات المكتب</div>
 <section class="services">
-  <div class="service"><div class="ico">◈</div><strong>بيع وشراء الأجهزة</strong><span>أجهزة PS4 وPS5 وPS2 وPS3 وXbox.</span></div>
-  <div class="service"><div class="ico">⇧</div><strong>الشاشات وملحقات الألعاب</strong><span>خدمات بيع وشراء الشاشات وملحقات الأجهزة.</span></div>
-  <div class="service"><div class="ico">▣</div><strong>الصيانة</strong><span>فحص وصيانة أجهزة الألعاب ومعالجة الأعطال.</span></div>
-  <div class="service"><div class="ico">◉</div><strong>تنزيل الألعاب</strong><span>تجهيز وتنزيل الألعاب للأجهزة المدعومة.</span></div>
+<div class="service"><b>بيع وشراء أجهزة الألعاب</b><span>PS4 • PS5 • PS3 • PS2 • Xbox</span></div>
+<div class="service"><b>الشاشات</b><span>بيع وشراء الشاشات وتجهيزها.</span></div>
+<div class="service"><b>تنزيل وتجهيز الألعاب</b><span>تنزيل الألعاب وتجهيز الأجهزة حسب المتاح.</span></div>
+<div class="service"><b>الصيانة والفحص</b><span>فحص الأجهزة وتشخيص الأعطال وخدمات الصيانة.</span></div>
 </section>
-<section class="activation" aria-label="فحص الجهاز والتفعيل">
-  <div class="activation-head"><h2>خدمة تفعيل PS4</h2><p>الكشف التلقائي عن إصدار النظام وحالة الكاش قبل المتابعة</p></div>
-  <div class="device-grid"><div class="device"><b>PS4</b><small>الكشف والتفعيل حسب إصدار النظام المدعوم</small></div></div>
-  <div class="rows">
-    <div class="row"><span class="lbl">الجهاز / إصدار النظام</span><span class="val" id="v-fw">جارٍ الكشف...</span></div>
-    <div class="row"><span class="lbl">التوافق</span><span class="val" id="v-sup">—</span></div>
-    <div class="row"><span class="lbl">حالة التفعيل</span><span class="val" id="v-st">جارٍ فحص إصدار النظام...</span></div>
-    <div class="row"><span class="lbl">ملفات الكاش</span><span class="val" id="v-cache">—</span></div>
-  </div>
-  <img id="reload-image" class="reload-image" src="./img.jpg" alt="مكتب الياسري"><div id="picker">
-    <div class="ptitle" id="picker-title">جاهز</div>
-    <div class="btns" id="btn-container"></div>
-  </div>
-  <div id="note" aria-live="polite"></div>
-  <p class="offline-note">يدعم تجهيز ملفات الكاش مسبقاً ثم فتح الصفحة واستخدام الملفات المخزنة عند انقطاع الإنترنت، متى كانت جميع الملفات قد اكتملت في ذاكرة المتصفح.</p>
+<hr>
+<section id="tools" aria-label="خدمة PS4">
+<div class="tools-head"><h2>خدمة PS4</h2><p>فحص إصدار النظام وتجهيز ملفات التفعيل المدعومة</p></div>
+<div class="row"><span class="lbl">الجهاز / إصدار النظام</span><span class="val" id="v-fw">جارٍ الكشف...</span></div>
+<div class="row"><span class="lbl">التوافق</span><span class="val" id="v-sup">—</span></div>
+<div class="row"><span class="lbl">حالة الخدمة</span><span class="val" id="v-st">جارٍ فحص إصدار النظام...</span></div>
+<div class="row"><span class="lbl">ملفات الكاش</span><span class="val" id="v-cache">—</span></div>
+<img id="reload-image" class="reload-image" src="./img.jpg" alt="مكتب الياسري">
+<div id="picker"><div class="ptitle" id="picker-title">جاهز</div><div class="btns" id="btn-container"></div></div>
+<div id="note" aria-live="polite"></div>
 </section>
-</main>
-<footer>مكتب الياسري • بيع وشراء أجهزة الألعاب والشاشات • تنزيل الألعاب • الصيانة</footer>
-</div>
+</main><footer>مكتب الياسري • بيع وشراء • ألعاب • شاشات • صيانة</footer></div>
 <script>
 (function () {
     function $(id) { return document.getElementById(id); }
