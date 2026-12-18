@@ -51,7 +51,6 @@ hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#514565,tran
 #note{margin-top:14px;font-size:11px;color:#aaa5bb;min-height:20px;text-align:center}
 .home-entry{margin-top:25px;text-align:center}.home-entry .btn{width:min(100%,360px);min-height:54px;font-size:15px;letter-spacing:.4px}.back-home{width:100%;margin-bottom:18px}
 #restart-notice{display:none;margin:14px 0 8px;padding:13px 15px;text-align:center;border:2px solid var(--gold);border-radius:10px;background:rgba(245,185,66,.12);color:#ffe0a0;font-size:clamp(14px,2.2vw,17px);font-weight:900;line-height:1.8;box-shadow:0 0 22px rgba(245,185,66,.12)}
-.reload-image{display:none;width:min(100%,440px);max-height:230px;object-fit:contain;margin:18px auto;border-radius:12px;box-shadow:0 14px 35px #0008}
 footer{text-align:center;color:#938da6;font-size:11px;margin:19px 0 4px}
 @media(max-width:520px){body{padding:12px}.panel{padding:22px 15px;border-radius:14px}.services{gap:8px}.service{padding:12px 10px;min-height:80px}.service b{font-size:12px}.service span{font-size:11px}.row{font-size:11px}.btn{width:100%}.intro{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
@@ -155,7 +154,6 @@ footer{font-size:10px;margin:6px 0 0;line-height:1.4}
 #tools-screen .hud-footer{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid rgba(118,255,3,.24);margin-top:18px;padding-top:12px;color:#91a28f;font-size:10px}
 #tools-screen .back-home{margin-bottom:12px}
 #restart-notice{display:none}
-#reload-image{display:none}
 @media(max-width:560px){#tools-screen .hud-top{align-items:flex-start}#tools-screen .ps-mark{font-size:15px}#tools-screen .device-card{padding:12px}#tools-screen .btns{grid-template-columns:1fr}#tools-screen .btn.warning{grid-column:auto}#tools-screen .row{gap:7px;padding:8px}.lbl,.val{font-size:11px}}
 
 
@@ -207,7 +205,6 @@ body{color:var(--text-main);background:linear-gradient(135deg,#050706 0%,#0a120e
 <div class="compat" id="compat-message" aria-live="polite">SYSTEM CHECK • PLEASE WAIT</div>
 </div>
 <div id="restart-notice" role="status"></div>
-<img id="reload-image" class="reload-image" src="./img.jpg" alt="مكتب الياسري" loading="lazy" fetchpriority="low" decoding="async">
 <div id="picker"><div class="ptitle" id="picker-title">اختر نوع التفعيل</div><div class="btns" id="btn-container"></div></div>
 <div id="note" aria-live="polite"></div>
 <footer class="hud-footer"><span>AL-YASIRI OFFICE</span><span>SUPPORT • SERVICE • SAFETY</span><span>TEaG3</span></footer>
@@ -302,11 +299,6 @@ body{color:var(--text-main);background:linear-gradient(135deg,#050706 0%,#0a120e
                 showPicker(true);
                 if (note) note.textContent = "تم تجاوز فحص التوافق يدوياً؛ المتابعة على مسؤوليتك.";
                 if (compatMessage) compatMessage.textContent = "MANUAL OVERRIDE • COMPATIBILITY NOT VERIFIED";
-                var overrideImage = $("reload-image");
-                if (overrideImage) {
-                    overrideImage.style.display = "block";
-                    overrideImage.alt = "مكتب الياسري";
-                }
             };
             container.appendChild(runBtn);
             if (note) note.textContent = "لا يوجد تأكيد توافق لهذا الإصدار؛ لا تتابع إلا إذا كنت تعرف المخاطر.";
@@ -352,8 +344,6 @@ body{color:var(--text-main);background:linear-gradient(135deg,#050706 0%,#0a120e
         ptitle.textContent = "تم تحديث ملفات الكاش — أعد تحميل الصفحة";
         var restartNotice = $("restart-notice");
         if (restartNotice) { restartNotice.textContent = "تم تحديث ملفات الكاش؛ أعد تحميل الصفحة لتطبيق النسخة الجديدة."; restartNotice.style.display = "block"; }
-        var reloadImage = $("reload-image");
-        if (reloadImage) reloadImage.style.display = "block";
         container.innerHTML = "";
 
         var btn = document.createElement("button");
