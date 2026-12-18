@@ -83,6 +83,53 @@ hr{background:linear-gradient(90deg,transparent,var(--line),transparent)}
 .reload-image{border:1px solid var(--line);box-shadow:0 14px 35px rgba(0,0,0,.55)}
 footer{color:#718078}
 
+/* Compact single-viewport home layout */
+html,body{min-height:100%;margin:0}
+body{min-height:100svh;padding:clamp(8px,1.8vh,18px) 12px;display:flex;align-items:center;justify-content:center}
+.wrap{width:100%;max-width:760px;margin:auto}
+.panel{padding:clamp(14px,2.4vh,22px) clamp(14px,2.5vw,24px);border-radius:15px}
+.brand{font-size:clamp(23px,4vh,31px);line-height:1.25;margin-bottom:2px}
+.sub{font-size:11px;line-height:1.5;margin-bottom:10px}
+.intro{padding:clamp(10px,1.8vh,15px);margin-bottom:10px}
+.intro h1{font-size:clamp(16px,2.5vh,19px);margin-bottom:3px}
+.intro p{font-size:12px;line-height:1.65}
+.tags{gap:5px;margin-top:8px}
+.tag{padding:4px 7px;font-size:9px}
+.section-title{font-size:12px;margin:10px 0 7px}
+.services{gap:7px}
+.service{min-height:64px;padding:9px 11px;border-radius:9px}
+.service b{font-size:12px;margin-bottom:2px}
+.service span{font-size:10px;line-height:1.55}
+.home-entry{margin-top:12px}
+.home-entry .btn{min-height:46px;padding:9px 14px;font-size:13px}
+footer{font-size:10px;margin:6px 0 0;line-height:1.4}
+@media(max-width:520px){
+ body{padding:7px 9px}
+ .panel{padding:13px 12px}
+ .intro{padding:10px}
+ .intro p{font-size:11px;line-height:1.55}
+ .tags{gap:4px}
+ .tag{padding:3px 6px;font-size:8px}
+ .services{gap:6px}
+ .service{min-height:61px;padding:8px}
+ .service b{font-size:11px}
+ .service span{font-size:9px}
+ .home-entry{margin-top:10px}
+ .home-entry .btn{width:100%;min-height:43px}
+}
+@media(max-height:700px){
+ body{padding-top:5px;padding-bottom:5px}
+ .panel{padding-top:10px;padding-bottom:10px}
+ .sub{margin-bottom:6px}
+ .intro{padding:8px;margin-bottom:7px}
+ .tags{margin-top:5px}
+ .section-title{margin:7px 0 5px}
+ .service{min-height:55px;padding:6px 8px}
+ .home-entry{margin-top:7px}
+ .home-entry .btn{min-height:40px}
+ footer{margin-top:4px}
+}
+
 </style>
 </head>
 <body>
